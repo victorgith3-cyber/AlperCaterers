@@ -328,7 +328,16 @@ footer.site a{text-decoration:none}footer.site a:hover{color:var(--amber)}
  .js .steps.go .step i{animation:pop .6s cubic-bezier(.34,1.56,.64,1) forwards;animation-delay:calc(var(--n)*.6s + .3s)}
  .js .steps.go .step i::after{animation:ping 8s ease-out infinite;animation-delay:calc(var(--n)*2s + 3.5s)}
 }
-@media(max-width:900px){.steps::after{display:none}}</style>
+@media(max-width:900px){.steps::after{display:none}}
+/* indicative rates */
+.rates{margin-top:1.8rem;background:#fff;border:1px solid #d6dccb;border-radius:var(--r);padding:1.3rem 1.4rem}
+.rates h3{font-size:1.25rem;margin-bottom:.3rem}
+.rates h3 small{font:500 .85rem var(--body);letter-spacing:0;color:var(--muted)}
+.rrow{display:flex;gap:.8rem;align-items:baseline;padding:.65rem 0;border-bottom:1px dashed #b7c3a6}
+.rrow span{flex:1;min-width:0}
+.rrow b{white-space:nowrap;color:var(--green)}
+.rates-note{margin-top:.8rem;font-size:.82rem;color:var(--muted)}
+@media(max-width:420px){.rrow{flex-direction:column;gap:.1rem}}</style>
 </head>
 <body>
 <header>
@@ -376,10 +385,10 @@ footer.site a{text-decoration:none}footer.site a:hover{color:var(--amber)}
    <p class="lead">Each button opens WhatsApp with your event type already filled in.</p>
   </div>
   <div class="bento">
-   <article class="cardx rv"><img src="images/tent.jpg" width="1200" height="896" alt="Guests served at a white-tent garden celebration" loading="lazy"><div class="cx"><h3>Weddings &amp; Ruracio</h3><p>Garden, church and traditional ceremonies with live stations, matching decor and a dedicated event captain.</p><div class="row2"><span class="price">From KES 2,800 <small>per guest</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book catering for a Wedding or Ruracio." href="#">Book a wedding</a></div></div></article>
-   <article class="cardx rv" style="--d:.1s"><img src="images/corporate.jpg" width="1000" height="839" alt="Guests being served at a corporate event buffet" loading="lazy" style="object-position:70% 50%"><div class="cx"><h3>Corporate</h3><p>Breakfast meetings, plated lunches and AGMs, served on time and invoiced cleanly.</p><div class="row2"><span class="price">From KES 1,500 <small>per guest</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book catering for a Corporate event." href="#">Book corporate</a></div></div></article>
-   <article class="cardx rv"><img src="images/canapes.jpg" width="1200" height="896" alt="Creative canapé platter with garnishes" loading="lazy" style="object-position:40% 50%"><div class="cx"><h3>Private Dining</h3><p>Canapés and chef-led dinners for 6 to 20 guests, left spotless.</p><div class="row2"><span class="price">From KES 4,500 <small>per guest</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book a Private Dining experience." href="#">Book a chef</a></div></div></article>
-   <article class="cardx rv" style="--d:.1s"><img src="images/serving.jpg" width="1200" height="896" alt="Team serving guests at an outdoor party" loading="lazy"><div class="cx"><h3>Birthdays &amp; Outdoor Feasts</h3><p>Buffet spreads, party menus and drink stations for gardens, farms and weekend getaways.</p><div class="row2"><span class="price">From KES 1,200 <small>per guest</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book catering for a Birthday or Outdoor event." href="#">Book a feast</a></div></div></article>
+   <article class="cardx rv"><img src="images/tent.jpg" width="1200" height="896" alt="Guests served at a white-tent garden celebration" loading="lazy"><div class="cx"><h3>Weddings &amp; Ruracio</h3><p>Garden, church and traditional ceremonies with live stations, matching decor and a dedicated event captain.</p><div class="row2"><span class="price">Custom quote <small>per event</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book catering for a Wedding or Ruracio." href="#">Book a wedding</a></div></div></article>
+   <article class="cardx rv" style="--d:.1s"><img src="images/corporate.jpg" width="1000" height="839" alt="Guests being served at a corporate event buffet" loading="lazy" style="object-position:70% 50%"><div class="cx"><h3>Corporate</h3><p>Breakfast meetings, plated lunches and AGMs, served on time and invoiced cleanly.</p><div class="row2"><span class="price">From KES 500 <small>per guest</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book catering for a Corporate event." href="#">Book corporate</a></div></div></article>
+   <article class="cardx rv"><img src="images/canapes.jpg" width="1200" height="896" alt="Creative canapé platter with garnishes" loading="lazy" style="object-position:40% 50%"><div class="cx"><h3>Private Dining</h3><p>Canapés and chef-led dinners for 6 to 20 guests, left spotless.</p><div class="row2"><span class="price">Custom quote <small>per event</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book a Private Dining experience." href="#">Book a chef</a></div></div></article>
+   <article class="cardx rv" style="--d:.1s"><img src="images/serving.jpg" width="1200" height="896" alt="Team serving guests at an outdoor party" loading="lazy"><div class="cx"><h3>Birthdays &amp; Outdoor Feasts</h3><p>Buffet spreads, party menus and drink stations for gardens, farms and weekend getaways.</p><div class="row2"><span class="price">Custom quote <small>per event</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book catering for a Birthday or Outdoor event." href="#">Book a feast</a></div></div></article>
   </div>
  </div>
 </section>
@@ -389,9 +398,14 @@ footer.site a{text-decoration:none}footer.site a:hover{color:var(--amber)}
   <div class="menu-img rv"><img src="images/salads.jpg" width="684" height="644" alt="Fresh colourful salads in white serving bowls" loading="lazy"><span class="tag">Made fresh, the same day</span></div>
   <div class="rv" style="--d:.1s">
    <span class="kicker">The menu</span><h2>Fresh flavours, <em style="color:var(--green)">creative plates.</em></h2>
-   <p class="lead">Sample dishes with demo prices. Every menu is shaped around your guests and dietary needs.</p>
-   <div class="dishes"><div class="dish"><img class="th" src="images/t-chicken.jpg" width="88" height="88" alt="Spiced chicken with garden slaw" loading="lazy"><div class="dt"><b>Spiced Chicken &amp; Garden Slaw</b><i>Pan-roasted chicken with colourful cabbage slaw</i></div><span class="p">KES 1,600</span></div><div class="dish"><img class="th" src="images/t-stew.jpg" width="88" height="88" alt="Orange stew with potato wedges" loading="lazy"><div class="dt"><b>Hearty Stew &amp; Spiced Wedges</b><i>Slow-cooked stew with seasoned potato wedges</i></div><span class="p">KES 1,300</span></div><div class="dish"><img class="th" src="images/t-sausages.jpg" width="88" height="88" alt="Breakfast sausages" loading="lazy"><div class="dt"><b>Breakfast Buffet</b><i>Sausages, boiled eggs, tea and coffee</i></div><span class="p">KES 1,100</span></div><div class="dish"><img class="th" src="images/t-fruit.jpg" width="88" height="88" alt="Fruit and ice cream cups" loading="lazy"><div class="dt"><b>Fruit &amp; Ice Cream Cups</b><i>Fresh fruit, ice cream and mint</i></div><span class="p">KES 450</span></div><div class="dish"><img class="th" src="images/t-juice.jpg" width="88" height="88" alt="Fresh juices" loading="lazy"><div class="dt"><b>Fresh Juice Station</b><i>Chilled juices from serving towers</i></div><span class="p">KES 450</span></div></div>
-   <a class="btn btn-dark" data-wa="Hello Alper Caterers, please share your full menu and prices." href="#">Request the full menu</a>
+   <p class="lead">Sample dishes from our menu. Every menu is shaped around your guests and dietary needs.</p>
+   <div class="dishes"><div class="dish"><img class="th" src="images/t-chicken.jpg" width="88" height="88" alt="Spiced chicken with garden slaw" loading="lazy"><div class="dt"><b>Spiced Chicken &amp; Garden Slaw</b><i>Pan-roasted chicken with colourful cabbage slaw</i></div></div><div class="dish"><img class="th" src="images/t-stew.jpg" width="88" height="88" alt="Orange stew with potato wedges" loading="lazy"><div class="dt"><b>Hearty Stew &amp; Spiced Wedges</b><i>Slow-cooked stew with seasoned potato wedges</i></div></div><div class="dish"><img class="th" src="images/t-sausages.jpg" width="88" height="88" alt="Breakfast sausages" loading="lazy"><div class="dt"><b>Breakfast Buffet</b><i>Sausages, boiled eggs, tea and coffee</i></div></div><div class="dish"><img class="th" src="images/t-fruit.jpg" width="88" height="88" alt="Fruit and ice cream cups" loading="lazy"><div class="dt"><b>Fruit &amp; Ice Cream Cups</b><i>Fresh fruit, ice cream and mint</i></div></div><div class="dish"><img class="th" src="images/t-juice.jpg" width="88" height="88" alt="Fresh juices" loading="lazy"><div class="dt"><b>Fresh Juice Station</b><i>Chilled juices from serving towers</i></div></div></div>
+   <div class="rates"><h3>Indicative rates <small>per person</small></h3>
+<div class="rrow"><span>Basic snack / tea service</span><b>KES 500 to 800</b></div>
+<div class="rrow"><span>Snack / tea-break service</span><b>KES 900 to 1,000</b></div>
+<div class="rrow"><span>Meal service (breakfast and lunch)</span><b>KES 1,200 to 1,500</b></div>
+<div class="rrow"><span>Extended full-day service</span><b>KES 1,700 to 1,800</b></div>
+<p class="rates-note">Rates are a guide. Your final quote depends on the menu, guest count, service period and location. Transport is charged separately, and event equipment or furniture is quoted separately.</p></div><a class="btn btn-dark" data-wa="Hello Alper Caterers, please share your full menu and prices." href="#">Request the full menu</a>
   </div>
  </div>
 </section>
@@ -496,7 +510,7 @@ footer.site a{text-decoration:none}footer.site a:hover{color:var(--amber)}
 <section class="faq" id="faq">
  <div class="wrap">
   <span class="kicker">FAQ</span><h2 class="rv">Quick answers.</h2>
-  <details><summary>Which areas do you serve?</summary><p>Nairobi and surrounding counties as standard. We travel further with a transport fee. Just ask.</p></details>
+  <details><summary>Which areas do you serve?</summary><p>Tell us your venue and we will quote it. Transport is charged separately, from KES 2,000 to 10,000 depending on the event location. Event equipment or furniture, where needed, is quoted separately.</p></details>
   <details><summary>How far ahead should I book?</summary><p>Weddings: 6 to 8 weeks. Corporate and private events: 1 to 2 weeks. Last-minute bookings depend on availability.</p></details>
   <details><summary>Can you cater for dietary needs?</summary><p>Yes. Vegetarian, vegan, halal, gluten-free and allergy-safe menus are available. Tell us when you enquire.</p></details>
   <details><summary>How do payments work?</summary><p>A 30% deposit secures your date. The balance is due 3 days before the event, by M-Pesa or bank transfer.</p></details>
