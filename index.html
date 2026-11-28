@@ -20,7 +20,7 @@
 <meta name="twitter:title" content="Alper Caterers | Catering in Nairobi for Weddings &amp; Events">
 <meta name="twitter:description" content="Fresh flavours and creative menus for weddings, corporate events, private dining and outdoor feasts in Nairobi, Kenya.">
 <meta name="twitter:image" content="https://alper-caterers.vercel.app/images/team.jpg">
-<meta name="theme-color" content="#0F3A22">
+<meta name="theme-color" content="#0F3A22"><meta name="format-detection" content="telephone=no">
 <link rel="icon" href="images/logo-mark.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -363,7 +363,35 @@ footer.site .social a:hover{background:#fff;color:var(--ink);border-color:#fff}
 .tc-body p{font-size:.95rem}
 .tc-body a{color:var(--green);font-weight:700}
 .tc-foot{padding:1rem 1.6rem;border-top:1px solid #e4e8d6;text-align:right}
-.tc-foot .btn{padding:.75rem 1.6rem}</style>
+.tc-foot .btn{padding:.75rem 1.6rem}
+/* mobile polish */
+a,button,summary,label,input,select{-webkit-tap-highlight-color:rgba(240,171,34,.28);touch-action:manipulation}
+.wabox{overscroll-behavior:contain}
+.fab{transition:transform .2s,opacity .25s,visibility .25s}
+details{padding:.8rem 0}
+summary{padding:.35rem 0}
+details p{margin-top:.35rem}
+@media(hover:none){
+ .btn:hover{transform:none}
+ .btn:active{transform:scale(.97)}
+ .cardx:hover>img,.mosaic figure:hover img{transform:none}
+ .step:hover i{translate:none;rotate:none}
+}
+@media(max-width:960px){
+ nav{overflow-y:auto;overscroll-behavior:contain}
+ nav>:first-child{margin-top:auto}
+ nav>:last-child{margin-bottom:auto}
+ nav a:not(.btn){padding:.3rem 0}
+ .flinks{gap:.15rem}
+ .flinks>a{padding:.3rem 0}
+ .fab.away{opacity:0;visibility:hidden;transform:scale(.7)}
+ body:has(.wabox:not([hidden])){overflow:hidden}
+}
+@media(max-width:600px){
+ .cal-h button{width:44px;height:44px}
+ .wab-x{width:44px;height:44px}
+}
+@media(max-width:480px){.hero .cta .btn,.closing .cta .btn{flex:1 1 100%}}</style>
 </head>
 <body>
 <header>
@@ -411,21 +439,21 @@ footer.site .social a:hover{background:#fff;color:var(--ink);border-color:#fff}
    <p class="lead">Each button opens WhatsApp with your event type already filled in.</p>
   </div>
   <div class="bento">
-   <article class="cardx rv"><img src="images/tent.jpg" width="1200" height="896" alt="Guests served at a white-tent garden celebration" loading="lazy"><div class="cx"><h3>Weddings &amp; Ruracio</h3><p>Garden, church and traditional ceremonies with live stations, matching decor and a dedicated event captain.</p><div class="row2"><span class="price">Custom quote <small>per event</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book catering for a Wedding or Ruracio." href="#">Book a wedding</a></div></div></article>
-   <article class="cardx rv" style="--d:.1s"><img src="images/corporate.jpg" width="1000" height="839" alt="Guests being served at a corporate event buffet" loading="lazy" style="object-position:70% 50%"><div class="cx"><h3>Corporate</h3><p>Breakfast meetings, plated lunches and AGMs, served on time and invoiced cleanly.</p><div class="row2"><span class="price">From KES 500 <small>per guest</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book catering for a Corporate event." href="#">Book corporate</a></div></div></article>
-   <article class="cardx rv"><img src="images/canapes.jpg" width="1200" height="896" alt="Creative canapé platter with garnishes" loading="lazy" style="object-position:40% 50%"><div class="cx"><h3>Private Dining</h3><p>Canapés and chef-led dinners for 6 to 20 guests, left spotless.</p><div class="row2"><span class="price">Custom quote <small>per event</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book a Private Dining experience." href="#">Book a chef</a></div></div></article>
-   <article class="cardx rv" style="--d:.1s"><img src="images/serving.jpg" width="1200" height="896" alt="Team serving guests at an outdoor party" loading="lazy"><div class="cx"><h3>Birthdays &amp; Outdoor Feasts</h3><p>Buffet spreads, party menus and drink stations for gardens, farms and weekend getaways.</p><div class="row2"><span class="price">Custom quote <small>per event</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book catering for a Birthday or Outdoor event." href="#">Book a feast</a></div></div></article>
+   <article class="cardx rv"><img src="images/tent.jpg" width="1200" height="896" alt="Guests served at a white-tent garden celebration" loading="lazy" decoding="async"><div class="cx"><h3>Weddings &amp; Ruracio</h3><p>Garden, church and traditional ceremonies with live stations, matching decor and a dedicated event captain.</p><div class="row2"><span class="price">Custom quote <small>per event</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book catering for a Wedding or Ruracio." href="#">Book a wedding</a></div></div></article>
+   <article class="cardx rv" style="--d:.1s"><img src="images/corporate.jpg" width="1000" height="839" alt="Guests being served at a corporate event buffet" loading="lazy" decoding="async" style="object-position:70% 50%"><div class="cx"><h3>Corporate</h3><p>Breakfast meetings, plated lunches and AGMs, served on time and invoiced cleanly.</p><div class="row2"><span class="price">From KES 500 <small>per guest</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book catering for a Corporate event." href="#">Book corporate</a></div></div></article>
+   <article class="cardx rv"><img src="images/canapes.jpg" width="1200" height="896" alt="Creative canapé platter with garnishes" loading="lazy" decoding="async" style="object-position:40% 50%"><div class="cx"><h3>Private Dining</h3><p>Canapés and chef-led dinners for 6 to 20 guests, left spotless.</p><div class="row2"><span class="price">Custom quote <small>per event</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book a Private Dining experience." href="#">Book a chef</a></div></div></article>
+   <article class="cardx rv" style="--d:.1s"><img src="images/serving.jpg" width="1200" height="896" alt="Team serving guests at an outdoor party" loading="lazy" decoding="async"><div class="cx"><h3>Birthdays &amp; Outdoor Feasts</h3><p>Buffet spreads, party menus and drink stations for gardens, farms and weekend getaways.</p><div class="row2"><span class="price">Custom quote <small>per event</small></span><a class="btn btn-wa" data-wa="Hello, I'd like to book catering for a Birthday or Outdoor event." href="#">Book a feast</a></div></div></article>
   </div>
  </div>
 </section>
 
 <section class="menu" id="menu">
  <div class="wrap menu-grid">
-  <div class="menu-img rv"><img src="images/salads.jpg" width="684" height="644" alt="Fresh colourful salads in white serving bowls" loading="lazy"><span class="tag">Made fresh, the same day</span></div>
+  <div class="menu-img rv"><img src="images/salads.jpg" width="684" height="644" alt="Fresh colourful salads in white serving bowls" loading="lazy" decoding="async"><span class="tag">Made fresh, the same day</span></div>
   <div class="rv" style="--d:.1s">
    <span class="kicker">The menu</span><h2>Fresh flavours, <em style="color:var(--green)">creative plates.</em></h2>
    <p class="lead">Sample dishes from our menu. Every menu is shaped around your guests and dietary needs.</p>
-   <div class="dishes"><div class="dish"><img class="th" src="images/t-chicken.jpg" width="88" height="88" alt="Spiced chicken with garden slaw" loading="lazy"><div class="dt"><b>Spiced Chicken &amp; Garden Slaw</b><i>Pan-roasted chicken with colourful cabbage slaw</i></div></div><div class="dish"><img class="th" src="images/t-stew.jpg" width="88" height="88" alt="Orange stew with potato wedges" loading="lazy"><div class="dt"><b>Hearty Stew &amp; Spiced Wedges</b><i>Slow-cooked stew with seasoned potato wedges</i></div></div><div class="dish"><img class="th" src="images/t-sausages.jpg" width="88" height="88" alt="Breakfast sausages" loading="lazy"><div class="dt"><b>Breakfast Buffet</b><i>Sausages, boiled eggs, tea and coffee</i></div></div><div class="dish"><img class="th" src="images/t-fruit.jpg" width="88" height="88" alt="Fruit and ice cream cups" loading="lazy"><div class="dt"><b>Fruit &amp; Ice Cream Cups</b><i>Fresh fruit, ice cream and mint</i></div></div><div class="dish"><img class="th" src="images/t-juice.jpg" width="88" height="88" alt="Fresh juices" loading="lazy"><div class="dt"><b>Fresh Juice Station</b><i>Chilled juices from serving towers</i></div></div></div>
+   <div class="dishes"><div class="dish"><img class="th" src="images/t-chicken.jpg" width="88" height="88" alt="Spiced chicken with garden slaw" loading="lazy" decoding="async"><div class="dt"><b>Spiced Chicken &amp; Garden Slaw</b><i>Pan-roasted chicken with colourful cabbage slaw</i></div></div><div class="dish"><img class="th" src="images/t-stew.jpg" width="88" height="88" alt="Orange stew with potato wedges" loading="lazy" decoding="async"><div class="dt"><b>Hearty Stew &amp; Spiced Wedges</b><i>Slow-cooked stew with seasoned potato wedges</i></div></div><div class="dish"><img class="th" src="images/t-sausages.jpg" width="88" height="88" alt="Breakfast sausages" loading="lazy" decoding="async"><div class="dt"><b>Breakfast Buffet</b><i>Sausages, boiled eggs, tea and coffee</i></div></div><div class="dish"><img class="th" src="images/t-fruit.jpg" width="88" height="88" alt="Fruit and ice cream cups" loading="lazy" decoding="async"><div class="dt"><b>Fruit &amp; Ice Cream Cups</b><i>Fresh fruit, ice cream and mint</i></div></div><div class="dish"><img class="th" src="images/t-juice.jpg" width="88" height="88" alt="Fresh juices" loading="lazy" decoding="async"><div class="dt"><b>Fresh Juice Station</b><i>Chilled juices from serving towers</i></div></div></div>
    <div class="rates"><h3>Indicative rates <small>per person</small></h3>
 <div class="rrow"><span>Basic snack / tea service</span><b>KES 500 to 800</b></div>
 <div class="rrow"><span>Snack / tea-break service</span><b>KES 900 to 1,000</b></div>
@@ -441,9 +469,9 @@ footer.site .social a:hover{background:#fff;color:var(--ink);border-color:#fff}
   <div class="rv"><span class="kicker">Our setup</span><h2>Styled to <em style="color:var(--green)">impress.</em></h2>
   <p class="lead">Gold chafing dishes, black linen and fresh greenery. Every buffet is dressed to suit your venue, from rooftops to boardrooms.</p></div>
   <div class="mosaic">
-   <figure class="m1 rv"><img src="images/buffet.jpg" width="1200" height="800" alt="Styled gold chafing-dish buffet on a rooftop terrace with green plants" loading="lazy"><figcaption>Rooftop buffet</figcaption></figure>
-   <figure class="m2 rv" style="--d:.1s"><img src="images/breakfast.jpg" width="1200" height="574" alt="Team serving a breakfast buffet of eggs and sausages with tea and coffee" loading="lazy"><figcaption>Breakfast service</figcaption></figure>
-   <figure class="m3 rv" style="--d:.2s"><img src="images/chafing.jpg" width="1200" height="896" alt="Gold chafing dishes with boiled eggs on a buffet table" loading="lazy"><figcaption>Live buffet stations</figcaption></figure>
+   <figure class="m1 rv"><img src="images/buffet.jpg" width="1200" height="800" alt="Styled gold chafing-dish buffet on a rooftop terrace with green plants" loading="lazy" decoding="async"><figcaption>Rooftop buffet</figcaption></figure>
+   <figure class="m2 rv" style="--d:.1s"><img src="images/breakfast.jpg" width="1200" height="574" alt="Team serving a breakfast buffet of eggs and sausages with tea and coffee" loading="lazy" decoding="async"><figcaption>Breakfast service</figcaption></figure>
+   <figure class="m3 rv" style="--d:.2s"><img src="images/chafing.jpg" width="1200" height="896" alt="Gold chafing dishes with boiled eggs on a buffet table" loading="lazy" decoding="async"><figcaption>Live buffet stations</figcaption></figure>
   </div>
  </div>
 </section>
@@ -472,12 +500,12 @@ footer.site .social a:hover{background:#fff;color:var(--ink);border-color:#fff}
   <form class="slip rv" id="bookForm" style="--d:.1s" aria-labelledby="bk">
    <h3 id="bk">Send an enquiry</h3>
    <small>We’ll continue the chat on WhatsApp.</small>
-   <label for="n">Your name</label><input id="n" required autocomplete="name" placeholder="e.g. Wanjiru Kamau">
+   <label for="n">Your name</label><input id="n" required autocomplete="name" autocapitalize="words" enterkeyhint="next" placeholder="e.g. Wanjiru Kamau">
    <label for="c">Type of event</label>
    <select id="c"><option>Weddings &amp; Ruracio</option><option>Corporate</option><option>Private Dining</option><option>Birthdays &amp; Outdoor Feasts</option></select>
    <div class="dp">
     <label for="d">Event date</label>
-    <input id="d" type="text" readonly placeholder="Choose a date" aria-haspopup="dialog" aria-expanded="false" aria-controls="cal" aria-required="true" autocomplete="off">
+    <input id="d" type="text" readonly inputmode="none" placeholder="Choose a date" aria-haspopup="dialog" aria-expanded="false" aria-controls="cal" aria-required="true" autocomplete="off">
     <div class="cal" id="cal" role="dialog" aria-label="Choose your event date" hidden>
      <div class="cal-h"><button type="button" id="prev" aria-label="Previous month">&#8249;</button><b id="calT" aria-live="polite"></b><button type="button" id="next" aria-label="Next month">&#8250;</button></div>
      <div class="cal-w" aria-hidden="true"><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div>
@@ -487,8 +515,8 @@ footer.site .social a:hover{background:#fff;color:var(--ink);border-color:#fff}
    </div>
    <small class="hint" id="dHint" aria-live="polite"></small>
    <div class="row">
-    <div><label for="g">Guests</label><input id="g" type="number" min="10" value="80" required inputmode="numeric"></div>
-    <div><label for="l">Venue or area</label><input id="l" placeholder="e.g. Karen"></div>
+    <div><label for="g">Guests</label><input id="g" type="number" min="1" value="80" required inputmode="numeric"></div>
+    <div><label for="l">Venue or area</label><input id="l" autocapitalize="words" enterkeyhint="send" placeholder="e.g. Karen"></div>
    </div>
    <button class="btn" type="submit">Send enquiry on WhatsApp</button>
    <p class="note">Free quote within 24 hours.</p>
@@ -554,7 +582,7 @@ footer.site .social a:hover{background:#fff;color:var(--ink);border-color:#fff}
 
 <footer class="site">
  <div class="wrap">
-  <div><img class="plate" src="images/logo-full.jpg" width="420" height="420" alt="Alper Caterers logo" loading="lazy"><p>Nairobi, Kenya</p></div>
+  <div><img class="plate" src="images/logo-full.jpg" width="420" height="420" alt="Alper Caterers logo" loading="lazy" decoding="async"><p>Nairobi, Kenya</p></div>
   <div class="flinks"><b style="color:#fff">Contact</b><a href="tel:+254720113703" id="phoneFoot">0720 113 703</a><a href="mailto:fngugi79@gmail.com">fngugi79@gmail.com</a><a href="#reviews" data-open-reviews>Leave a review</a><a href="#terms" data-open-terms>Terms &amp; Conditions</a><ul class="social" id="social" aria-label="Social media"></ul></div>
   <p class="copy">© <span id="yr"></span> Alper Caterers. We don’t just serve food, we create experiences.</p>
  </div>
@@ -686,7 +714,7 @@ function render() {
 function openCal() {
   const now = new Date(), b = dateVal ? parts(dateVal) : null;
   vy = b ? b[0] : now.getFullYear(); vm = b ? b[1] - 1 : now.getMonth();
-  render(); cal.hidden = false; d.setAttribute("aria-expanded", "true");
+  render(); cal.hidden = false; d.setAttribute("aria-expanded", "true"); cal.scrollIntoView({block:"nearest", behavior:"smooth"});
 }
 function closeCal() { cal.hidden = true; d.setAttribute("aria-expanded", "false"); }
 function pick(v) { dateVal = v; d.value = fmt(v); closeCal(); updateHint(); d.focus(); }
@@ -767,6 +795,13 @@ $("rform").addEventListener("submit", e => {
   $("tcDone").addEventListener("click", close);
   box.addEventListener("click", e => { if (e.target === box) close(); });
   addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+})();
+
+/* mobile: tuck the floating WhatsApp button away while the booking form is on screen */
+(function () {
+  const f = document.querySelector(".fab"), b = $("book");
+  if (!f || !b || !("IntersectionObserver" in window)) return;
+  new IntersectionObserver(es => es.forEach(e => f.classList.toggle("away", e.isIntersecting)), {rootMargin: "-20% 0px -20% 0px"}).observe(b);
 })();
 </script>
 </body>
