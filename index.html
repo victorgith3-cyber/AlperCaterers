@@ -391,7 +391,130 @@ details p{margin-top:.35rem}
  .cal-h button{width:44px;height:44px}
  .wab-x{width:44px;height:44px}
 }
-@media(max-width:480px){.hero .cta .btn,.closing .cta .btn{flex:1 1 100%}}</style>
+@media(max-width:480px){.hero .cta .btn,.closing .cta .btn{flex:1 1 100%}}
+/* MOBILE EXPERIENCE IMPROVEMENTS - DEC 2026 */
+
+@media (max-width:960px) {
+  header .wrap {
+    min-height:64px;
+    gap:.65rem;
+  }
+
+  nav {
+    inset:calc(64px + env(safe-area-inset-top)) 0 0;
+    justify-content:flex-start;
+    align-items:stretch;
+    gap:.35rem;
+    padding:clamp(1.25rem,5vh,2.5rem) 1.25rem calc(2rem + env(safe-area-inset-bottom));
+  }
+
+  nav>:first-child,
+  nav>:last-child {
+    margin:0;
+  }
+
+  nav a:not(.btn) {
+    display:flex;
+    align-items:center;
+    min-height:52px;
+    padding:.65rem 1rem;
+    border-bottom:1px solid rgba(255,255,255,.12);
+    font-size:clamp(1.2rem,4vw,1.45rem);
+  }
+
+  nav a:not(.btn)::after {
+    display:none;
+  }
+
+  nav .btn {
+    width:min(100%,360px);
+    min-height:52px;
+    margin:.8rem auto 0;
+    font-size:1rem;
+  }
+}
+
+@media (max-width:600px) {
+  .hero {
+    padding:3rem 0 3.5rem;
+  }
+
+  .hero-grid {
+    gap:2rem;
+  }
+
+  .hero h1 {
+    font-size:clamp(2.35rem,10vw,3.5rem);
+    line-height:1.02;
+    max-width:13ch;
+  }
+
+  .hero .lead {
+    font-size:1rem;
+    line-height:1.65;
+    margin-bottom:1.5rem;
+  }
+
+  .chips {
+    margin-top:1.5rem;
+    gap:.45rem;
+  }
+
+  .chips li {
+    padding:.4rem .75rem;
+    font-size:.8rem;
+  }
+
+  .collage {
+    width:min(100%,460px);
+    aspect-ratio:1.08/1;
+  }
+}
+
+@media (max-width:440px) {
+  header .wrap {
+    min-height:62px;
+  }
+
+  nav {
+    inset:calc(62px + env(safe-area-inset-top)) 0 0;
+  }
+
+  .logo {
+    gap:.45rem;
+  }
+
+  .logo img {
+    height:38px;
+  }
+
+  .brand {
+    font-size:1rem;
+  }
+
+  .hbook {
+    padding:.58rem .75rem;
+    font-size:.78rem;
+  }
+
+  .burger {
+    width:42px;
+    height:42px;
+  }
+
+  .hero h1 {
+    font-size:clamp(2.25rem,10vw,3rem);
+  }
+
+  .hero .cta .btn {
+    min-height:50px;
+  }
+
+  .collage {
+    aspect-ratio:1/1.04;
+  }
+}
+</style>
 </head>
 <body>
 <header>
@@ -502,7 +625,7 @@ details p{margin-top:.35rem}
    <small>We’ll continue the chat on WhatsApp.</small>
    <label for="n">Your name</label><input id="n" required autocomplete="name" autocapitalize="words" enterkeyhint="next" placeholder="e.g. Wanjiru Kamau">
    <label for="c">Type of event</label>
-   <select id="c"><option>Weddings &amp; Ruracio</option><option>Corporate</option><option>Private Dining</option><option>Birthdays &amp; Outdoor Feasts</option></select>
+   <select id="c" required><option>Weddings &amp; Ruracio</option><option>Corporate</option><option>Private Dining</option><option>Birthdays &amp; Outdoor Feasts</option></select>
    <div class="dp">
     <label for="d">Event date</label>
     <input id="d" type="text" readonly inputmode="none" placeholder="Choose a date" aria-haspopup="dialog" aria-expanded="false" aria-controls="cal" aria-required="true" autocomplete="off">
@@ -566,7 +689,7 @@ details p{margin-top:.35rem}
   <span class="kicker">FAQ</span><h2 class="rv">Quick answers.</h2>
   <details><summary>Which areas do you serve?</summary><p>Tell us your venue and we will quote it. Transport is charged separately, from KES 2,000 to 10,000 depending on the event location. Event equipment or furniture, where needed, is quoted separately.</p></details>
   <details><summary>How far ahead should I book?</summary><p>Weddings: 6 to 8 weeks. Corporate and private events: 1 to 2 weeks. Last-minute bookings depend on availability.</p></details>
-  <details><summary>Can you cater for dietary needs?</summary><p>Yes. Vegetarian, vegan, halal, gluten-free and allergy-safe menus are available. Tell us when you enquire.</p></details>
+  <details><summary>Can you cater for dietary needs?</summary><p>Dietary options are available. Please disclose any allergies in advance when you enquire.</p></details>
   <details><summary>How do payments work?</summary><p>A 30% deposit secures your date. The balance is due 3 days before the event, by M-Pesa or bank transfer.</p></details>
  </div>
 </section>
@@ -763,7 +886,7 @@ const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) 
 document.querySelectorAll("[data-open-reviews]").forEach(a => a.addEventListener("click", e => {
   e.preventDefault(); $("reviews").hidden = false; $("reviews").scrollIntoView({behavior:"smooth"});
 }));
-if (CONFIG.reviews.length || location.hash === "#reviews") $("reviews").hidden = false;
+if (CONFIG.reviews.length) $("reviews").hidden = false;
 if (CONFIG.googleReviewUrl) { $("gRev").href = CONFIG.googleReviewUrl; $("gRev").hidden = false; }
 $("rform").addEventListener("submit", e => {
   e.preventDefault();
