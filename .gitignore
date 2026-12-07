@@ -1,1 +1,6 @@
 index.backup*.html
+
+# Local backups (do not publish)
+index.backup*.html
+index-before-*.html
+backups/
